@@ -1,1 +1,1 @@
-![]https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Git%20Flow%20Diagram/GitWorkFlow.png
+![](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Git%20Flow%20Diagram/GitWorkFlow.png)
