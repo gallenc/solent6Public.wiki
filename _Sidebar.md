@@ -1,5 +1,6 @@
 * Home
-> Git-Flow-Diagram
+
+> [[Git-Flow-Diagram]]
 > Pull-Request-Automated-Testing-Structure
 
 * Image Recognition
