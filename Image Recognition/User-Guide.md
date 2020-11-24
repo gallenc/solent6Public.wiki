@@ -1,16 +1,11 @@
-# Image Recognition (Micro-Service) User Guide
+## Introduction
+This 
 
 ## Contents
-* [Introduction](#introduction)
 * [Configuration Manual](#configuration)
 * [Contracts](#contracts)
 * [Diagrams](#diagrams)
 * [Dependencies](#dependencies)
-
-
-<a name="introduction"></a>
-## Introduction
-This 
 
 
 <a name="configuration"></a>
