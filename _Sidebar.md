@@ -1,7 +1,7 @@
 * Home
-> * [[Git-Flow-Diagram]]
-> * [[Pull-Request-Automated-Testing-Structure]]
+    * [[Git-Flow-Diagram]]
+    * [[Pull-Request-Automated-Testing-Structure]]
 
 * Image Recognition
--- [[User-Guide]]
--- [[Developer-Guide]]
+    * [[User-Guide]]
+    * [[Developer-Guide]]
