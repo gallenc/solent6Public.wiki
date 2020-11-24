@@ -7,15 +7,15 @@
 * [Diagrams](#diagrams)
 * [Dependencies](#dependencies)
 
+
 <a name="introduction"></a>
 ## Introduction
 This 
-#
+
 
 <a name="configuration"></a>
 ## Configuration Manual
 
-#
 
 <a name="contracts"></a>
 ## Contracts
@@ -25,6 +25,7 @@ https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/P1%20Agreem
 ### P2 and P3 Contract
 https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/P3%20Agreement.pdf
 #
+
 
 <a name="diagrams"></a>
 ## Diagrams
@@ -36,6 +37,7 @@ This diagram shows the content and flow of JMS messages in and out of the image 
 This diagram shows the flow of JMS messages thought the image recognition micro service.
 [[assets/messageDiagram.png]]
 #
+
 
 <a name="dependencies"></a>
 ## Dependencies
