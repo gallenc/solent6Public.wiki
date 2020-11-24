@@ -1,8 +1,32 @@
 # Image Recognition (Micro-Service) User Guide
+#
+
 ## Introduction
+
+#
+
 ## Configuration Manual
+
+#
+
 ## Contracts
+Below are the two contracts one negotiated between P2 Image Recognition and P1 Image Receiving. The other between P2 Image Recognition and P3 Reconcile Charging Exit.
+### P2 and P1 Contract
+https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/P1%20Agreement.pdf
+### P2 and P3 Contract
+https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/P3%20Agreement.pdf
+#
+
 ## Diagrams
-- Message
-- Flow
+### Message Diagram
+This diagram shows the content and flow of JMS messages in and out of the image recognition micro service.
+![Message Diagram](assets/messageDiagram.png)
+### Flow Diagram
+This diagram shows the flow of JMS messages thought the image recognition micro service.
+![Message Diagram]()
+#
+
 ## Dependencies
+* #### **devops-bom** - This dependency has been added to allow for the inclusion of any global dependencies. The bill of materials (BOM) can be found at the following link: https://github.com/gallenc/solent6Public/blob/devel/mainProject/parent/bom/pom.xml
+* #### **net.sf.javaanpr** (Version 1.2.7) - This library has been chosen for the number plate recognition part of the P2 Image recognition micro-service. For more information about the library please visit this link: https://mvnrepository.com/artifact/net.sf.javaanpr/javaanpr
+#
