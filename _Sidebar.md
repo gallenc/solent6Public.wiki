@@ -5,3 +5,6 @@
 * Image Recognition
     * [[User-Guide]]
     * [[Developer-Guide]]
+
+* Common Artefacts
+    * [[JSON-Message]]
