@@ -1,7 +1,7 @@
 # Image Recognition (Micro-Service) User Guide
 #
 ## Contents
-[link text](#dependencies)
+[Dependencies](#dependencies)
 
 ## Introduction
 This 
