@@ -20,7 +20,7 @@ https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/P3%20Agreem
 ## Diagrams
 ### Message Diagram
 This diagram shows the content and flow of JMS messages in and out of the image recognition micro service.
-[["/assets/messageDiagram.PNG"]]
+![](https://github.com/gallenc/solent6Public/wiki/image%20recognition/assets/messageDiagram.png)
 ### Flow Diagram
 This diagram shows the flow of JMS messages thought the image recognition micro service.
 ![Message Diagram]()
