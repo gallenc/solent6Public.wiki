@@ -34,5 +34,7 @@ This diagram shows the flow of JMS messages thought the image recognition micro 
 
 <a name="dependencies"></a>
 ## Dependencies
-* **devops-bom** - This dependency has been added to allow for the inclusion of any global dependencies. The bill of materials (BOM) can be found at the following link: https://github.com/gallenc/solent6Public/blob/devel/mainProject/parent/bom/pom.xml
-* **net.sf.javaanpr** (Version 1.2.7) - This library has been chosen for the number plate recognition part of the P2 Image recognition micro-service. For more information about the library please visit this link: https://mvnrepository.com/artifact/net.sf.javaanpr/javaanpr
+### devops-bom
+This dependency has been added to allow for the inclusion of any global dependencies. The bill of materials (BOM) can be found at the following link: https://github.com/gallenc/solent6Public/blob/devel/mainProject/parent/bom/pom.xml
+### net.sf.javaanpr (Version 1.2.7) 
+This library has been chosen for the number plate recognition part of the P2 Image recognition micro-service. For more information about the library please visit this link: https://mvnrepository.com/artifact/net.sf.javaanpr/javaanpr
