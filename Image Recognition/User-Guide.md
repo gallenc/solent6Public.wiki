@@ -6,6 +6,7 @@ The Image Recognition micro-service receives JMS (Java Messaging Service) messag
 * [Configuration Manual](#configuration)
 * [Contracts](#contracts)
 * [Diagrams](#diagrams)
+* [Testing](#testing)
 * [Dependencies](#dependencies)
 
 
@@ -30,6 +31,11 @@ This diagram shows the content and flow of JMS messages in and out of the image 
 ### Flow Diagram
 This diagram shows the flow of JMS messages thought the image recognition micro service.
 [[assets/SystemDiagram.png]]
+
+
+<a name="testing"></a>
+## Testing
+If you would like to test that the image recognition micro-service is working the current version of the test plan can be found here: https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/Test%20Plan.pdf
 
 
 <a name="dependencies"></a>
