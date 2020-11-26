@@ -4,9 +4,17 @@
   - [[Pull-Request-Documentation]]
   - [[YAML-Scripts]]
 
+* Receiving Images
+
 * Image Recognition
   - [[User-Guide]]
   - [[Developer-Guide]]
+
+* Reconcile Charging
+
+* User Onboarding
+
+* User Billing
 
 * Common Artefacts
   - [[JSON-Message]]
