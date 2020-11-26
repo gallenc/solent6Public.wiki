@@ -5,6 +5,15 @@ The purpose of this class is to handle all the information of a photo that has b
 ### Class Diagram
 ![Class Diagram](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/JSONMessageClass-ClassDiagram.png)
 #
+### Methods:
+#### Within the class there are getters and setters for each of the attributes. Explained below are the additional methods to add extra functionality.  
+* ### toJson()
+  * Converts JSONMessage Object to a JSON string and returns the string
+* ### imageFromString()
+  * #### Reads in a string of bytes to an input stream and returns an image. Will be used to get the image to put into the image Converter
+* ### convertImageToString()
+  * #### Takes the actual image and uses ImageIO and DatatypeConverter to turn it into a base64 string that can be used in the JSON
+#
 ### Dependencies
 #### A few extra dependencies have been added to this project which are explained below.
 * #### Jackson 
@@ -17,16 +26,6 @@ The purpose of this class is to handle all the information of a photo that has b
 #### [Junit Dependency](https://github.com/junit-team/junit4)
 #### [Javax Dependency](https://docs.oracle.com/javase/8/docs/api/javax/xml/bind/package-summary.html)
 #
-### Methods:
-#### Within the class there are getters and setters for each of the attributes. Explained below are the additional methods to add extra functionality.  
-* ### toJson()
-  * Converts JSONMessage Object to a JSON string and returns the string
-* ### imageFromString()
-  * #### Reads in a string of bytes to an input stream and returns an image. Will be used to get the image to put into the image Converter
-* ### convertImageToString()
-  * #### Takes the actual image and uses ImageIO and DatatypeConverter to turn it into a base64 string that can be used in the JSON
-#
-
 
 
 
