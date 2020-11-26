@@ -17,6 +17,9 @@
   - This has been added for the testing of the class within the test class. 
 * #### javax.xml.bind
   - This has been added for the base64 DatatypeConverter 
+#### [Jackson Dependency](https://github.com/FasterXML/jackson-databind)
+#### [Junit Dependency](https://github.com/junit-team/junit4)
+#### [Javax Dependency](https://docs.oracle.com/javase/8/docs/api/javax/xml/bind/package-summary.html)
 #
 ### Methods:
 #### Within the class there are getters and setters for each of the attributes. Explained below are the additional methods to add extra functionality.  
@@ -27,10 +30,7 @@
 * ### convertImageToString()
   * #### Takes the actual image and uses ImageIO and DatatypeConverter to turn it into a base64 string that can be used in the JSON
 #
-### Useful Resources: 
-#### [Jackson Dependency](https://github.com/FasterXML/jackson-databind)
-#### [Junit Dependency](https://github.com/junit-team/junit4)
-#### [Javax Dependency](https://docs.oracle.com/javase/8/docs/api/javax/xml/bind/package-summary.html)
+
 
 
 
