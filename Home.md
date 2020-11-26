@@ -15,10 +15,11 @@ Diagrams explaining the system are also accessible to the right.
 
 <a name="problem"></a>
 ## Problem Statement
-
+### We were asked to create a road traffic camera system that captured images of cars entering and exiting the motorway to generate monthly invoices charging car owners who are registered to use the motorway. The system needs an attached GUI for user functionality.
 
 <a name="explanation"></a>
 ## System Explanation
+### The system created contains a front end GUI. Within that, a login functionality has been implemented where logged in users are able to enter their car, payment and contact details along with viewing and paying bills. The process of calculating bills in starts with the capturing of images of cars, recognising the number plates and tracking their exit. Charging is calculated on exit of the motorway and charges are collated into bills every month. 
 
 <a name="diagram"></a>
 ## Complete System Diagram
