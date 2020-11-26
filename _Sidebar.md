@@ -1,12 +1,12 @@
 * Home
- - [[Git-Flow-Diagram]]
- - [[Pull-Request-Automated-Testing-Structure]]
- - [[Pull-Request-Documentation]]
- - [[YAML-Scripts]]
+  - [[Git-Flow-Diagram]]
+  - [[Pull-Request-Automated-Testing-Structure]]
+  - [[Pull-Request-Documentation]]
+  - [[YAML-Scripts]]
 
 * Image Recognition
- - [[User-Guide]]
- - [[Developer-Guide]]
+  - [[User-Guide]]
+  - [[Developer-Guide]]
 
 * Common Artefacts
- - [[JSON-Message]]
+  - [[JSON-Message]]
