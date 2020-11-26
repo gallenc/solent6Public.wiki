@@ -1,6 +1,6 @@
 ## Contents
 * [Introduction](#introduction)
-* [Class Diagram](#class)
+* [Class Diagram](#diagram)
 * [Methods](#methods)
 * [Dependencies](#dependencies)
 
