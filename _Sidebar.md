@@ -5,26 +5,26 @@
   - [[YAML-Scripts]]
 
 * Receiving Images
-  - [[User-Guide]]
-  - [[Developer-Guide]]
+  - [[P1-User-Guide]]
+  - [[P1-Developer-Guide]]
 
 * Image Recognition
-  - [[User-Guide]]
-  - [[Developer-Guide]]
+  - [[P2-User-Guide]]
+  - [[P2-Developer-Guide]]
 
 * Reconcile Charging
-  - [[User-Guide]]
-  - [[Developer-Guide]]
+  - [[P3-User-Guide]]
+  - [[P3-Developer-Guide]]
 
 * DevOps
 
 * User Onboarding
-  - [[User-Guide]]
-  - [[Developer-Guide]]
+  - [[P5-User-Guide]]
+  - [[P5-Developer-Guide]]
 
 * User Billing
-  - [[User-Guide]]
-  - [[Developer-Guide]]
+  - [[P6-User-Guide]]
+  - [[P6-Developer-Guide]]
 
 * Common Artefacts
   - [[JSON-Message]]
