@@ -1,8 +1,9 @@
-# JSON Message Class
-
+### Introduction: 
+#### JSONMessage is a Java object class containing the functionality to create a JSONMessage object along with the serilisation and deserilsation of that object. There is also functionality to turn the photo string attribute into an image and convert it back again. 
+#
 ### Class Diagram
 ![Class Diagram](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/JSONMessageClass-ClassDiagram.png)
-
+#
 ### Introduction: 
 #### JSONMessage is a Java object class containing the functionality to create a JSONMessage object along with the serilisation and deserilsation of that object. There is also functionality to turn the photo string attribute into an image and convert it back again. 
 #
