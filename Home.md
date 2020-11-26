@@ -14,8 +14,8 @@ Diagrams explaining the system are also accessible to the right.
 * [Group 6 - User Billing](#p6)
 
 <a name="problem"></a>
-## Problem Statement
-### We were asked to create a road traffic camera system that captured images of cars entering and exiting the motorway to generate monthly invoices charging car owners who are registered to use the motorway. The system needs an attached GUI for user functionality.
+## Problem Statement 
+- We were asked to create a road traffic camera system that captured images of cars entering and exiting the motorway to generate monthly invoices charging car owners who are registered to use the motorway. The system needs an attached GUI for user functionality.
 
 <a name="explanation"></a>
 ## System Explanation
