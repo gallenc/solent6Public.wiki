@@ -1,22 +1,16 @@
-# JSON Message Class
-
-### Class Diagram
-![Class Diagram](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/JSONMessageClass-ClassDiagram.png)
+## Contents
+* [Introduction](#introduction)
+* [Class Diagram](#diagrams)
+* [Methods](#methods)
+* [Dependencies](#dependencies)
 
 ### Introduction: 
-#### JSONMessage is a Java object class containing the functionality to create a JSONMessage object along with the serilisation and deserilsation of that object. There is also functionality to turn the photo string attribute into an image and convert it back again. 
+#### JSONMessage is a Java object class containing the functionality to create a JSONMessage object along with the serialisation and deserialisation of that object. There is also functionality to turn the photo string attribute into an image and convert it back again. 
+The purpose of this class is to handle all the information of a photo that has been taken by a camera. The class diagram shows the attributes along with its functions. This project has been placed in the common artifacts folder so that it can be used by any team.
 #
-### Uses:
-#### The purpose of this class is to handle all the information of a photo that has been taken by a camera. The class diagram shows the attributes along with its functions. This project has been placed in the common artifacts folder so that it can be used by any team. 
-#
-### Dependencies
-#### A few extra dependencies have been added to this project which are explained below.
-* #### Jackson 
-  - This is included within the proejct to parse the JSON in the object.
-* #### Junit
-  - This has been added for the testing of the class within the test class. 
-* #### javax.xml.bind
-  - This has been added for the base64 DatatypeConverter 
+<a name="diagrams"></a>
+### Class Diagram
+![Class Diagram](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/JSONMessageClass-ClassDiagram.png)
 #
 ### Methods:
 #### Within the class there are getters and setters for each of the attributes. Explained below are the additional methods to add extra functionality.  
@@ -27,10 +21,18 @@
 * ### convertImageToString()
   * #### Takes the actual image and uses ImageIO and DatatypeConverter to turn it into a base64 string that can be used in the JSON
 #
-### Useful Resources: 
+### Dependencies
+#### A few extra dependencies have been added to this project which are explained below.
+* #### Jackson 
+  - This is included within the proejct to parse the JSON in the object.
+* #### Junit
+  - This has been added for the testing of the class within the test class. 
+* #### javax.xml.bind
+  - This has been added for the base64 DatatypeConverter 
 #### [Jackson Dependency](https://github.com/FasterXML/jackson-databind)
 #### [Junit Dependency](https://github.com/junit-team/junit4)
 #### [Javax Dependency](https://docs.oracle.com/javase/8/docs/api/javax/xml/bind/package-summary.html)
+#
 
 
 
