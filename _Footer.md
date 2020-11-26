@@ -1,1 +1,1 @@
-Made with :heart: in Southampton | &#169; MMXX Solent University
+Southampton | &#169; MMXX Solent University
