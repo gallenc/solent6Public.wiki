@@ -2,7 +2,7 @@
 The pages to the right split the project into its microservices with user and developer guides to explain each.
 Diagrams explaining the system are also accessible to the right.
 
-##Contents 
+## Contents 
 * [Problem Statement](#problem)
 * [System Explanation](#explanation)
 * [Complete System Diagram](#system)
