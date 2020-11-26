@@ -17,8 +17,6 @@
   - [[Developer-Guide]]
 
 * DevOps
-  - [[User-Guide]]
-  - [[Developer-Guide]]
 
 * User Onboarding
   - [[User-Guide]]
