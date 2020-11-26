@@ -1,6 +1,6 @@
 ## Contents
 * [Introduction](#introduction)
-* [Class Diagram](#classdiagram)
+* [Class Diagram](#diagrams)
 * [Methods](#methods)
 * [Dependencies](#dependencies)
 
@@ -8,6 +8,7 @@
 #### JSONMessage is a Java object class containing the functionality to create a JSONMessage object along with the serialisation and deserialisation of that object. There is also functionality to turn the photo string attribute into an image and convert it back again. 
 The purpose of this class is to handle all the information of a photo that has been taken by a camera. The class diagram shows the attributes along with its functions. This project has been placed in the common artifacts folder so that it can be used by any team.
 #
+<a name="diagrams"></a>
 ### Class Diagram
 ![Class Diagram](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/JSONMessageClass-ClassDiagram.png)
 #
