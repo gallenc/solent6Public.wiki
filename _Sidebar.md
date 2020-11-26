@@ -12,6 +12,8 @@
 
 * Reconcile Charging
 
+* DevOps
+
 * User Onboarding
 
 * User Billing
