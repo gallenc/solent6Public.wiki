@@ -1,6 +1,5 @@
 # Welcome to the Road Traffic Toll System Wiki
-The pages to the right split the project into its microservices with user and developer guides to explain each.
-Diagrams explaining the system are also accessible to the right.
+The side bar to the right provides easy access to information about each microservice within the system.
 
 ## Contents 
 * [Problem Statement](#problem)
