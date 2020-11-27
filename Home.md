@@ -29,7 +29,7 @@ Diagrams explaining the system are also accessible to the right.
 
 <a name="p2"></a>
 ## Group 2 - Image Recognition
-[P2-User-Guide]
+[[P2-User-Guide]]
 
 <a name="p3"></a>
 ## Group 3 - Reconcile charging
