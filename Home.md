@@ -26,20 +26,28 @@ Diagrams explaining the system are also accessible to the right.
 
 <a name="p1"></a>
 ## Group 1 - Image Capture
+  - [[P1-User-Guide]]
+  - [[P1-Developer-Guide]]
 
 <a name="p2"></a>
 ## Group 2 - Image Recognition
-[[P2-User-Guide]]
+  - [[P2-User-Guide]]
+  - [[P2-Developer-Guide]]
 
 <a name="p3"></a>
 ## Group 3 - Reconcile charging
+  - [[P3-User-Guide]]
+  - [[P3-Developer-Guide]]
 
 <a name="p4"></a>
 ## Group 4 - Devops
 
 <a name="p5"></a>
 ## Group 5 - User Onboarding
+  - [[P5-User-Guide]]
+  - [[P5-Developer-Guide]]
 
 <a name="p6"></a>
 ## Group 6 - User Billing
-
+  - [[P6-User-Guide]]
+  - [[P6-Developer-Guide]]
