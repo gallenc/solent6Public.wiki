@@ -5,7 +5,7 @@ Diagrams explaining the system are also accessible to the right.
 ## Contents 
 * [Problem Statement](#problem)
 * [System Explanation](#explanation)
-* [Complete System Diagram](#system)
+* [Complete System Diagram](#diagram)
 * [Group 1 - Image Capture](#p1)
 * [Group 2 - Image Recognition](#p2)
 * [Group 3 - Reconcile charging](#p3)

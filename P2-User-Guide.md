@@ -30,7 +30,7 @@ This diagram shows the content and flow of JMS messages in and out of the image 
 [[assets/messageDiagram2.png]]
 ### Flow Diagram
 This diagram shows the flow of JMS messages thought the image recognition micro service.
-[[assets/SystemDiagram.png]]
+[[ImageRecognition/assets/SystemDiagram.png]]
 
 
 <a name="testing"></a>
