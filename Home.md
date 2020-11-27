@@ -12,6 +12,8 @@ Diagrams explaining the system are also accessible to the right.
 * [Group 4 - Devops](#p4)
 * [Group 5 - User Onboarding](#p5)
 * [Group 6 - User Billing](#p6)
+* [Common Artifacts](#artifacts)
+* [Diagrams](#diagrams)
 
 <a name="problem"></a>
 ## Problem Statement 
@@ -51,3 +53,10 @@ Diagrams explaining the system are also accessible to the right.
 ## Group 6 - User Billing
   - [[P6-User-Guide]]
   - [[P6-Developer-Guide]]
+
+<a name="artifacts"></a>
+## Common Artifacts 
+  - [[JSON-Message]]
+
+<a name="diagrams"></a>
+## Project Diagrams
