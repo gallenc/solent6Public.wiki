@@ -1,9 +1,4 @@
 * Home
-  - [[Git-Flow-Diagram]]
-  - [[Pull-Request-Automated-Testing-Structure]]
-  - [[Pull-Request-Documentation]]
-  - [[YAML-Scripts]]
-  - [[Building-a-Maven-Project-Locally]]
 
 * Receiving Images
   - [[P1-User-Guide]]
@@ -18,6 +13,11 @@
   - [[P3-Developer-Guide]]
 
 * DevOps
+  - [[Git-Flow-Diagram]]
+  - [[Pull-Request-Automated-Testing-Structure]]
+  - [[Pull-Request-Documentation]]
+  - [[YAML-Scripts]]
+  - [[Building-a-Maven-Project-Locally]]
 
 * User Onboarding
   - [[P5-User-Guide]]
