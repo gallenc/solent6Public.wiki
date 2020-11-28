@@ -4,7 +4,7 @@ The side bar to the right provides easy access to information about each microse
 ## Contents 
 * [Problem Statement](#problem)
 * [System Explanation](#explanation)
-* [Overall System Diagram](#system)
+* [System Diagram](#system)
 * [Group 1 - Image Capture](#p1)
 * [Group 2 - Image Recognition](#p2)
 * [Group 3 - Reconcile charging](#p3)
@@ -22,8 +22,8 @@ The side bar to the right provides easy access to information about each microse
 ## System Explanation
 - The system created contains a front end GUI. Within that, a login functionality has been implemented where logged in users are able to enter their car, payment and contact details along with viewing and paying bills. The process of calculating bills in starts with the capturing of images of cars, recognising the number plates and tracking their exit. Charging is calculated on exit of the motorway and charges are collated into bills every month. 
 
-<a name="diagram"></a>
-## Overall System Diagram
+<a name="system"></a>
+## System Diagram
 [[ImageRecognition/assets/System_Diagram.png]]
 
 <a name="p1"></a>
