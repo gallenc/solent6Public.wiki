@@ -24,7 +24,7 @@ The side bar to the right provides easy access to information about each microse
 
 <a name="diagram"></a>
 ## Overall System Diagram
-[[assets/System_Diagram.png]]
+[[ImageRecognition/assets/System_Diagram.png]]
 
 <a name="p1"></a>
 ## Group 1 - Image Capture
