@@ -1,4 +1,5 @@
 * Home
+  - [[Home.md]]
 
 * Receiving Images
   - [[P1-User-Guide]]
