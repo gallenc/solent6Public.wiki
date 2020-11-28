@@ -43,7 +43,12 @@ The side bar to the right provides easy access to information about each microse
 
 <a name="p4"></a>
 ## Group 4 - Devops
-
+  - [[Git-Flow-Diagram]]
+  - [[Pull-Request-Automated-Testing-Structure]]
+  - [[Pull-Request-Documentation]]
+  - [[YAML-Scripts]]
+  - [[Building-a-Maven-Project-Locally]]
+  
 <a name="p5"></a>
 ## Group 5 - User Onboarding
   - [[P5-User-Guide]]
