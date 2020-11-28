@@ -4,11 +4,7 @@ The side bar to the right provides easy access to information about each microse
 ## Contents 
 * [Problem Statement](#problem)
 * [System Explanation](#explanation)
-<<<<<<< HEAD
 * [Overall System Diagram](#system)
-=======
-* [Complete System Diagram](#diagram)
->>>>>>> bb410ed810d63bc73e3c662ac608c72da85aece1
 * [Group 1 - Image Capture](#p1)
 * [Group 2 - Image Recognition](#p2)
 * [Group 3 - Reconcile charging](#p3)
