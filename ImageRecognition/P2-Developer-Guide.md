@@ -32,7 +32,7 @@ The micro-service was developed as a Maven Java application that uses the OneJar
 ## Diagrams
 - Usecases 
 [[ImageRecognition/assets/RobustnessDiagram.png]]
-- Sequance
+- Sequence 
 
 <a name="dependencies"></a>
 ## Dependencies
