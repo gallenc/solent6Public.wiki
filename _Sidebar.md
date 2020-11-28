@@ -3,6 +3,7 @@
   - [[Pull-Request-Automated-Testing-Structure]]
   - [[Pull-Request-Documentation]]
   - [[YAML-Scripts]]
+  - [[Building-a-Maven-Project-Locally]]
 
 * Receiving Images
   - [[P1-User-Guide]]

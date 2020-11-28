@@ -1,17 +1,22 @@
 # Welcome to the Road Traffic Toll System Wiki
-The pages to the right split the project into its microservices with user and developer guides to explain each.
-Diagrams explaining the system are also accessible to the right.
+The side bar to the right provides easy access to information about each microservice within the system.
 
 ## Contents 
 * [Problem Statement](#problem)
 * [System Explanation](#explanation)
+<<<<<<< HEAD
 * [Overall System Diagram](#system)
+=======
+* [Complete System Diagram](#diagram)
+>>>>>>> bb410ed810d63bc73e3c662ac608c72da85aece1
 * [Group 1 - Image Capture](#p1)
 * [Group 2 - Image Recognition](#p2)
 * [Group 3 - Reconcile charging](#p3)
 * [Group 4 - Devops](#p4)
 * [Group 5 - User Onboarding](#p5)
 * [Group 6 - User Billing](#p6)
+* [Common Artifacts](#artifacts)
+* [Diagrams](#diagrams)
 
 <a name="problem"></a>
 ## Problem Statement 
@@ -27,19 +32,35 @@ Diagrams explaining the system are also accessible to the right.
 
 <a name="p1"></a>
 ## Group 1 - Image Capture
+  - [[P1-User-Guide]]
+  - [[P1-Developer-Guide]]
 
 <a name="p2"></a>
 ## Group 2 - Image Recognition
+  - [[P2-User-Guide]]
+  - [[P2-Developer-Guide]]
 
 <a name="p3"></a>
 ## Group 3 - Reconcile charging
+  - [[P3-User-Guide]]
+  - [[P3-Developer-Guide]]
 
 <a name="p4"></a>
 ## Group 4 - Devops
 
 <a name="p5"></a>
 ## Group 5 - User Onboarding
+  - [[P5-User-Guide]]
+  - [[P5-Developer-Guide]]
 
 <a name="p6"></a>
 ## Group 6 - User Billing
+  - [[P6-User-Guide]]
+  - [[P6-Developer-Guide]]
 
+<a name="artifacts"></a>
+## Common Artifacts 
+  - [[JSON-Message]]
+
+<a name="diagrams"></a>
+## Project Diagrams

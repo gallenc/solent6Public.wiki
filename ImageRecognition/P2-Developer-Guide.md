@@ -20,7 +20,7 @@ The micro-service was developed as a Maven Java application that uses the OneJar
 * The JSONMessage serialiser library
 * The JavaANPR library
 
-[[assets/DeploymentDiagram.png]]
+[[ImageRecognition/assets/DeploymentDiagram.png]]
 
 <a name="configuration"></a>
 ## Configuration Manual
@@ -31,7 +31,7 @@ The micro-service was developed as a Maven Java application that uses the OneJar
 <a name="diagrams"></a>
 ## Diagrams
 - Usecases 
-[[assets/RobustnessDiagram.png]]
+[[ImageRecognition/assets/RobustnessDiagram.png]]
 - Sequance
 
 <a name="dependencies"></a>
