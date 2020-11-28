@@ -1,5 +1,5 @@
 ## Introduction
-The Image Recognition micro-service receives JMS (Java Messaging Service) messages from the p1RecieveImages queue on the configured JMS server. Once received the JMS message content is deserialized to an object. The base64 encoded image, in that object, is then sent to the Java ANPR library to extract the number plate. The returned number plate is then added to the object. Then the object is serialized, added to a JMS message, and sent to the p3ImageRecognition topic on the configured JMS server. 
+The Image Recognition micro-service receives JMS (Java Messaging Service) messages from the p1RecieveImages queue on the configured JMS server. Once received the JMS message content is deserialized to an object. The base64 encoded image, in that object, is then sent to the Java ANPR library to extract the number plate. The returned number plate is then added to the object. Then the object is serialized, added to a JMS message, and sent to the p2ImageRecognition topic on the configured JMS server. 
 
 
 ## Contents
