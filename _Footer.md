@@ -1,1 +1,1 @@
-Southampton | &#169; MMXX Solent University
+&#169; MMXX Solent University
