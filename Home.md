@@ -25,7 +25,7 @@ The side bar to the right provides easy access to information about each microse
 <a name="system"></a>
 ## System Diagram
 [[ImageRecognition/assets/System_Diagram.png]]
-
+- The diagram above shows the functionality of the system. The setup cameras begin by taking photos of the cars that enter and exit the motorway. These images are placed into a queue and received by team 1 (Image receiver). The image along with the other information such as camera ID and timestamp are stored within a database through the API created by team one. The information is also sent into a queue which is received by group 2 (Image recognition). The number plate is recognised from the image and added to the object and serialised and sent to a message topic. The message is consumed by group 3 (charge reconciler) so that a charging record can be created. Team 5 (User onboarding) and team 6 (user billing) have been working together to create the GUI for the application. Users are created and stored within a database and information about images can be retrieved from the database created by team 1. All of the code mentioned is packaged separately and uploaded to github where they can be reviewed and uploaded to the JFROG server and run using docker compose which is all managed by group 4 (devops).
 <a name="p1"></a>
 ## Group 1 - Image Capture
   - [[P1-User-Guide]]
