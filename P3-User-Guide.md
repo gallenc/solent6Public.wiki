@@ -17,8 +17,8 @@ Message:<br>
 <p>"photo": ""</p>
 }
 <br>
-**uuid:** is the universal unique identifier for the image in the P1 database<br>
-**cameraId:** is the origimatin cameras uinique ID number.<br>
-**timestamp:** is the ISO-8601 stadard.<br>
-**numberplate:** will be the recognised numberplate add by p2.<br>
-**photo:** is the base64 encoded image.<br>
+uuid: is the universal unique identifier for the image in the P1 database<br>
+cameraId: is the origimatin cameras uinique ID number.<br>
+timestamp: is the ISO-8601 stadard.<br>
+numberplate: will be the recognised numberplate add by p2.<br>
+photo: is the base64 encoded image.<br>
