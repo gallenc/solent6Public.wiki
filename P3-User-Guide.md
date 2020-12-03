@@ -4,10 +4,12 @@ The P3 receives a JMS message from P2 and sends a message to the broker. The mic
 
 # Contracts
 
-## P2-Image Recognition
+## P2-Image Recognition >> P3-Reconcile Charging
+We get the license plates from P2 with the time stamp and the camera that took the picture.
 
-Queue name: p2ImageRecognition<br>
+<br>Queue name: p2ImageRecognition<br>
 Message:<br>
+The message consists of a JSON object.
 
 {<br>
 <p>"uuid": "123e4567-e89b-12d3-a456-556642440000",</p>
@@ -22,3 +24,9 @@ cameraId: is the origimatin cameras uinique ID number.<br>
 timestamp: is the ISO-8601 stadard.<br>
 numberplate: will be the recognised numberplate add by p2.<br>
 photo: is the base64 encoded image.<br>
+
+## P3-Reconcile Charging >> P4-DevOps
+
+{<br>
+..<br>
+}<br>
