@@ -4,4 +4,21 @@ The P3 receives a JMS message from P2 and sends a message to the broker. The mic
 
 # Contracts
 
-P2-Image Recognition
+## P2-Image Recognition
+
+Queue name: p2ImageRecognition<br>
+Message:<br>
+
+{<br>
+<p>"uuid": "123e4567-e89b-12d3-a456-556642440000",</p>
+<p>"cameraId": 1,</p>
+<p>"timestamp": "2020-11-05T17:24:30.000+00:00",</p>
+<p>"numberplate": "PP587AO",</p>
+<p>"photo": ""</p>
+}
+<br>
+**uuid:** is the universal unique identifier for the image in the P1 database<br>
+**cameraId:** is the origimatin cameras uinique ID number.<br>
+**timestamp:** is the ISO-8601 stadard.<br>
+**numberplate:** will be the recognised numberplate add by p2.<br>
+**photo:** is the base64 encoded image.<br>
