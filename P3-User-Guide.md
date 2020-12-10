@@ -26,8 +26,9 @@ numberplate: will be the recognised numberplate add by p2.<br>
 photo: is the base64 encoded image.<br>
 
 ## P3-Reconcile Charging >> P6-User Billing
+We pass P6 timestamps from the entrance and exit of the vehicle. The price is calculated based on the calculated time between entry and exit.
 
-<br>Queue name: p3ReconcileCharging<br>
+Queue name: p3ReconcileCharging<br>
 Message:<br>
 The message consists of a JSON object.
 {<br>
@@ -39,8 +40,3 @@ The message consists of a JSON object.
 "charge": "25",<br>
 "charge_rate": "5"<br>
 }<br>
-
-"uuid-entry": "123e4567-e89b-12d3-a456-556642440000"
-"uuid-exit": "123e4567-23dc-12d3-a456-645500060244"
-"charge": "25",<br>
-"charge_rate": "5"<br>
