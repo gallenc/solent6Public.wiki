@@ -7,16 +7,16 @@ The P3 receives a JMS message from P2 and sends a message to the broker. The mic
 ## P2-Image Recognition >> P3-Reconcile Charging
 We get the license plates from P2 with the time stamp and the camera that took the picture.
 
-<br>Queue name: p2ImageRecognition<br>
+Queue name: p2ImageRecognition<br>
 Message:<br>
 The message consists of a JSON object.
 
 {<br>
-<p>"uuid": "123e4567-e89b-12d3-a456-556642440000",</p>
-<p>"cameraId": 1,</p>
-<p>"timestamp": "2020-11-05T17:24:30.000+00:00",</p>
-<p>"numberplate": "PP587AO",</p>
-<p>"photo": ""</p>
+"uuid": "123e4567-e89b-12d3-a456-556642440000",<br>
+"cameraId": 1,<br>
+"timestamp": "2020-11-05T17:24:30.000+00:00",<br>
+"numberplate": "PP587AO",<br>
+"photo": ""<br>
 }
 <br>
 uuid: is the universal unique identifier for the image in the P1 database<br>
@@ -25,8 +25,22 @@ timestamp: is the ISO-8601 stadard.<br>
 numberplate: will be the recognised numberplate add by p2.<br>
 photo: is the base64 encoded image.<br>
 
-## P3-Reconcile Charging >> P4-DevOps
+## P3-Reconcile Charging >> P6-User Billing
 
+<br>Queue name: p3ReconcileCharging<br>
+Message:<br>
+The message consists of a JSON object.
 {<br>
-..<br>
+"entry_camera": "1",<br>
+"entry_time": "2020.11.03.06.43.19",<br>
+"exit_camera": "2",<br>
+"exit_time": "2020.11.03.09.43.19"<br>
+"number_plate": "PP587AO",<br>
+"charge": "25",<br>
+"charge_rate": "5"<br>
 }<br>
+
+"uuid-entry": "123e4567-e89b-12d3-a456-556642440000"
+"uuid-exit": "123e4567-23dc-12d3-a456-645500060244"
+"charge": "25",<br>
+"charge_rate": "5"<br>
