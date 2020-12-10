@@ -31,6 +31,7 @@ We pass P6 timestamps from the entrance and exit of the vehicle. The price is ca
 Queue name: p3ReconcileCharging<br>
 Message:<br>
 The message consists of a JSON object.
+<br>
 {<br>
 "entry_camera": "1",<br>
 "entry_time": "2020.11.03.06.43.19",<br>
