@@ -12,7 +12,22 @@ The Image Recognition micro-service receives JMS (Java Messaging Service) messag
 
 <a name="configuration"></a>
 ## Configuration Manual
+The JMS server information can be configured through the `system.properties` file. The default configurations are:
+```properties
+# The url of the ActiveMQ broker that manages the input queue and output topics 
+jms.url = tcp://activemq:61616
 
+# The username and password used to connect to the broker
+jms.username = username
+jms.password = password
+```
+
+These options can be changed by replacing the file `/deployments/system.properties` in the platerecognition container.
+
+This can be achieved through the following docker command:
+```
+docker cp /path/to/new/system.properties CONTAINER_ID:/deployments/system.properties
+``` 
 
 <a name="contracts"></a>
 ## Contracts
