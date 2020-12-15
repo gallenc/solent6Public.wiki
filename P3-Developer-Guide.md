@@ -169,6 +169,26 @@
 </table>
 
 # Test requirements
+<table>
+<tr>
+<th>case</th>
+<th>expected outcome</th>
+</tr>
 
+<tr>
+<td>C1 - car entries and exits</td>
+<td>Calculate time between entry and exit</td>
+</tr>
+
+<tr>
+<td>C2 - car entries in but not exits</td>
+<td>Missing car</td>
+</tr>
+
+<tr>
+<td>C3 - car exits but never entered</td>
+<td>Unauthorized car</td>
+</tr>
+</table>
 # Structure
 ![](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team3/Documentation/imgpsh_mobile_save.jpg)
