@@ -140,7 +140,35 @@
 </tr>
 </table>
 
+# Functional and non-functional feature requirements
+<table>
+<tr>
+<th>Functional</th>
+<th>Non-Functional</th>
+</tr>
+
+<tr>
+<td>
+<li>Receive JMS message string and parse JSON
+<li>Count time between entrance and departure
+<li>Calculate charge 
+<li>Do not need permanent storage, send full journey details to jms queue. (P6 will handle this)
+<li>Store list of cars on motorway 
+<li>Store current charge shcedule and rate 
+<li>API To update charge schedule 
+<li>Store historic schedules and rates
+</td>
+<td>
+<li>Current Charge shcedule can be stored in memory - h2 
+<li>Current list of cars can be stored in memory database - h2
+<li>Charge shcedule should be loaded from file on system startup
+<li>Charge schedule should save to file on system shutdown
+<li>Charge schedule should update in memory via api call 
+</td>
+</tr>
 </table>
+
+# Test requirements
 
 # Structure
 ![](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team3/Documentation/imgpsh_mobile_save.jpg)
