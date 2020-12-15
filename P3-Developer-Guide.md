@@ -197,7 +197,7 @@
 
 <tr>
 <td>C5 - car exits twice</td>
-<td>exception</td>
+<td>Exception</td>
 </tr>
 
 <tr>
