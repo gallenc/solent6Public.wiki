@@ -189,6 +189,22 @@
 <td>C3 - car exits but never entered</td>
 <td>Unauthorized car</td>
 </tr>
+
+<tr>
+<td>C4 - car enters twice</td>
+<td>Exception</td>
+</tr>
+
+<tr>
+<td>C5 - car exits twice</td>
+<td>exception</td>
+</tr>
+
+<tr>
+<td>C6 - car exceeds pay zone</td>
+<td>Service calculates correct Price</td>
+</tr>
 </table>
+
 # Structure
 ![](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team3/Documentation/imgpsh_mobile_save.jpg)
