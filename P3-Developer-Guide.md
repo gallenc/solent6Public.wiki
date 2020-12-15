@@ -102,7 +102,7 @@
 
 <tr>
 <td>13</td>
-<td>Add wiki</td>
+<td>Add Wiki</td>
 <td color="green">Done</td>
 <td>Raimund</td>
 </tr>
@@ -134,7 +134,7 @@
 
 <tr>
 <td>17</td>
-<td>Add wiki</td>
+<td>Add Wiki</td>
 <td color="orange">In Progress</td>
 <td>Raimund</td>
 </tr>
