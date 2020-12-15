@@ -15,35 +15,35 @@
 <tr>
 <td>1</td>
 <td>Create System Design</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>James</td>
 </tr>
 
 <tr>
 <td>2</td>
 <td>Create Project Plan</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>All</td>
 </tr>
 
 <tr>
 <td>3</td>
 <td>Create Presentation</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>All</td>
 </tr>
 
 <tr>
 <td>4</td>
 <td>Initial Research</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>All</td>
 </tr>
 
 <tr>
 <td>5</td>
 <td>Creating Wiki</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>Raimund</td>
 </tr>
 
@@ -54,56 +54,56 @@
 <tr>
 <td>6</td>
 <td>Send Messages to a JMS Queue</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>Aaron</td>
 </tr>
 
 <tr>
 <td>7</td>
 <td>Rx Messages From a JMS Queue</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>Aaron</td>
 </tr>
 
 <tr>
 <td>8</td>
 <td>Create Test Plan</td>
-<td>In Progress</td>
+<td color="orange">In Progress</td>
 <td>James</td>
 </tr>
 
 <tr>
 <td>9</td>
 <td>Create Unit Tests</td>
-<td>In Progress</td>
+<td color="orange">In Progress</td>
 <td>Aaron</td>
 </tr>
 
 <tr>
 <td>10</td>
 <td>Finalise Project Plan</td>
-<td>In Progress</td>
+<td color="orange">In Progress</td>
 <td>All</td>
 </tr>
 
 <tr>
 <td>11</td>
 <td>Create CSV Reader Class</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>James</td>
 </tr>
 
 <tr>
 <td>12</td>
 <td>Create CSV Reader Unit Tests</td>
-<td>In Progress</td>
+<td color="orange">In Progress</td>
 <td>James</td>
 </tr>
 
 <tr>
 <td>13</td>
 <td>Add wiki</td>
-<td>Done</td>
+<td color="green">Done</td>
 <td>Raimund</td>
 </tr>
 
@@ -114,28 +114,28 @@
 <tr>
 <td>14</td>
 <td>Execute Test Plan</td>
-<td>To Do</td>
+<td color="red">To Do</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td>15</td>
 <td>Finalise Documentation</td>
-<td>In Progress</td>
+<td color="red">To Do</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td>16</td>
 <td>Integrate System</td>
-<td>To Do</td>
+<td color="red">To Do</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td>17</td>
 <td>Add wiki</td>
-<td>In Progress</td>
+<td color="orange">In Progress</td>
 <td>Raimund</td>
 </tr>
 </table>
