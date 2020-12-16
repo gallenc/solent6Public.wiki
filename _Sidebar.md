@@ -1,6 +1,9 @@
 * Receiving Images
   - [[P1-User-Guide]]
   - [[P1-Developer-Guide]]
+  - [[P1-Microservice-Layout]]
+  - [[P1-Deployment-Model]]
+  - [[P1-Docker-VS-Virtual-Machines]]
 
 * Image Recognition
   - [[P2-User-Guide]]
