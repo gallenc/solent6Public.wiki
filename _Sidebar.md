@@ -4,6 +4,7 @@
   - [[P1-Microservice-Layout]]
   - [[P1-Deployment-Model]]
   - [[P1-Docker-VS-Virtual-Machines]]
+  - [[P1-Commit-Order]]
 
 * Image Recognition
   - [[P2-User-Guide]]
