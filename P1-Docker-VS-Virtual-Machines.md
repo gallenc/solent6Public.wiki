@@ -1,0 +1,1 @@
+![Microservice Layout](ReceivingImages/assets/Docker-VS-VMs.png)
