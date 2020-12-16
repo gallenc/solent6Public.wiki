@@ -1,0 +1,1 @@
+![Deployment Model](ReceivingImages/assets/Deployment-Model.PNG)
