@@ -1,1 +1,1 @@
-![](Receiving Images/assets/Microservice-Layout.png)
+![Microservice Layout](ReceivingImages/assets/Microservice-Layout.png)
