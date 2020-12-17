@@ -209,3 +209,5 @@
 # Structure
 ![](https://github.com/gallenc/solent6Public/blob/main/teamFolders/team3/Documentation/imgpsh_mobile_save.jpg)
 ![](https://github.com/gallenc/solent6Public/blob/devel/teamFolders/team3/Documentation/UML.png)
+
+![](https://github.com/gallenc/solent6Public/blob/devel/teamFolders/team3/Documentation/SystemFlowchart.png)
