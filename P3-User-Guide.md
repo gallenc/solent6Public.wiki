@@ -13,13 +13,16 @@ Queue name: p2ImageRecognition<br>
 Message:<br>
 The message consists of a JSON object.
 
-{<br>
-"uuid": "123e4567-e89b-12d3-a456-556642440000",<br>
-"cameraId": 1,<br>
-"timestamp": "2020-11-05T17:24:30.000+00:00",<br>
-"numberplate": "PP587AO",<br>
-"photo": ""<br>
+```json
+{
+   "uuid": "123e4567-e89b-12d3-a456-556642440000",
+   "cameraId": 1,
+   "timestamp": "2020-11-05T17:24:30.000+00:00",
+   "numberplate": "PP587AO",
+   "photo": ""
 }
+```
+
 <br>
 uuid: is the universal unique identifier for the image in the P1 database<br>
 cameraId: is the origimatin cameras uinique ID number.<br>
@@ -34,12 +37,14 @@ Queue name: p3ReconcileCharging<br>
 Message:<br>
 The message consists of a JSON object.
 <br>
-{<br>
-"entry_camera": "1",<br>
-"entry_time": "2020.11.03.06.43.19",<br>
-"exit_camera": "2",<br>
-"exit_time": "2020.11.03.09.43.19"<br>
-"number_plate": "PP587AO",<br>
-"charge": "25",<br>
-"charge_rate": "5"<br>
-}<br>
+```json
+{
+   "entry_camera": "1",
+   "entry_time": "2020.11.03.06.43.19",
+   "exit_camera": "2",
+   "exit_time": "2020.11.03.09.43.19",
+   "number_plate": "PP587AO",
+   "charge": "25",
+   "charge_rate": "5"
+}
+```
