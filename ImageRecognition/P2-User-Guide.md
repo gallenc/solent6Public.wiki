@@ -50,7 +50,8 @@ This diagram shows the flow of JMS messages thought the image recognition micro 
 
 <a name="testing"></a>
 ## Testing
-If you would like to test that the image recognition micro-service is working the current version of the test plan can be found here: https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/Test%20Plan.pdf
+If you would like to test that the image recognition microservice is working you can spin up the test harness and ActiveMQ server using the Docker Compose file here: https://github.com/gallenc/solent6Public/blob/devel/mainProject/parent/imagerecognition/platerecognition/docker/docker-compose.yml This runs some of the tests found in the test plan here: https://github.com/gallenc/solent6Public/blob/main/teamFolders/team2/Documentation/Test%20Plan.pdf The diagram below shows how the Docker Compose file works.
+[[assets/DockerComposeDiagram.png]]
 
 
 <a name="dependencies"></a>
